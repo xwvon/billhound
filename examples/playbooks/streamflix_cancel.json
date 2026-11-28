@@ -1,0 +1,36 @@
+{
+  "merchant": "StreamFlix",
+  "portal_url": "https://account.streamflix.example/billing",
+  "steps": [
+    {
+      "action": "goto",
+      "target": "https://account.streamflix.example/login"
+    },
+    {
+      "action": "check_gate",
+      "gate_kind": "sign_in",
+      "instruction": "Sign in to your StreamFlix account and complete any 2FA or CAPTCHA challenge in the live browser window."
+    },
+    {
+      "action": "goto",
+      "target": "https://account.streamflix.example/cancelplan"
+    },
+    {
+      "action": "screenshot",
+      "target": "cancellation_summary"
+    },
+    {
+      "action": "check_gate",
+      "gate_kind": "final_confirm",
+      "instruction": "Review the cancellation terms (effective at end of billing cycle) and approve clicking Finish Cancellation."
+    },
+    {
+      "action": "click",
+      "target": "button[data-testid='finish-cancel']"
+    },
+    {
+      "action": "confirm_cancelled",
+      "target": "cancellation_receipt"
+    }
+  ]
+}

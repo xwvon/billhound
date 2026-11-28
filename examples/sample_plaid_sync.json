@@ -1,0 +1,60 @@
+{
+  "next_cursor": "plaid-cursor-2026-11-28",
+  "has_more": false,
+  "added": [
+    {
+      "transaction_id": "tx_1",
+      "date": "2026-09-01",
+      "merchant_name": "FiberNet ISP",
+      "name": "FIBERNET ISP #4821",
+      "amount": 65.0,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "RENT_AND_UTILITIES"}
+    },
+    {
+      "transaction_id": "tx_2",
+      "date": "2026-10-01",
+      "merchant_name": "FiberNet ISP",
+      "name": "FIBERNET ISP #4821",
+      "amount": 65.0,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "RENT_AND_UTILITIES"}
+    },
+    {
+      "transaction_id": "tx_3",
+      "date": "2026-11-01",
+      "merchant_name": "FiberNet ISP",
+      "name": "FIBERNET ISP #4821",
+      "amount": 84.99,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "RENT_AND_UTILITIES"}
+    },
+    {
+      "transaction_id": "tx_4",
+      "date": "2026-10-15",
+      "merchant_name": "MusicWave Plus",
+      "name": "MUSICWAVE PLUS",
+      "amount": 10.99,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "ENTERTAINMENT"}
+    },
+    {
+      "transaction_id": "tx_5",
+      "date": "2026-11-15",
+      "merchant_name": "MusicWave Plus",
+      "name": "MUSICWAVE PLUS",
+      "amount": 12.99,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "ENTERTAINMENT"}
+    },
+    {
+      "transaction_id": "tx_refund",
+      "date": "2026-11-16",
+      "merchant_name": "MusicWave Plus",
+      "name": "MUSICWAVE REFUND",
+      "amount": -2.0,
+      "iso_currency_code": "USD",
+      "personal_finance_category": {"primary": "ENTERTAINMENT"}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+date,merchant,amount,currency,category
+2026-08-01,FiberNet ISP #4821,65.00,USD,Utilities
+2026-09-01,FiberNet ISP #4821,65.00,USD,Utilities
+2026-10-01,FiberNet ISP #4821,65.00,USD,Utilities
+2026-11-01,FiberNet ISP #4821,84.99,USD,Utilities
+2026-08-12,StreamFlix *SUB,15.49,USD,Entertainment
+2026-09-12,StreamFlix *SUB,15.49,USD,Entertainment
+2026-10-12,StreamFlix *SUB,15.49,USD,Entertainment
+2026-11-12,StreamFlix *SUB,19.99,USD,Entertainment
+2026-09-05,CloudNote Pro,10.00,USD,Software
+2026-10-05,CloudNote Pro,10.00,USD,Software
+2026-11-05,CloudNote Pro,10.00,USD,Software
+2026-11-06,CloudNote Pro,10.00,USD,Software
+2026-11-18,Corner Coffee,5.75,USD,Dining
